@@ -1,0 +1,1101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maura Scent | Luxury Fragrances & Beauty</title>
+<meta name="description" content="Discover luxury fragrances, perfumes and beauty essentials at Maura Scent. Luxury in every spray.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://js.paystack.co/v1/inline.js"></script>
+
+<style>
+:root {
+  --black: #080807;
+  --surface: #11110f;
+  --surface2: #191815;
+  --gold: #dcae45;
+  --gold-light: #f4d17a;
+  --white: #fff;
+  --muted: #aaa69d;
+  --border: rgba(220,174,69,.25);
+  --serif: 'Cormorant Garamond', serif;
+  --sans: 'DM Sans', sans-serif;
+}
+
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body {
+  background:var(--black);
+  color:var(--white);
+  font-family:var(--sans);
+}
+button, input { font:inherit; }
+button { cursor:pointer; }
+a { color:inherit; text-decoration:none; }
+img { display:block; width:100%; object-fit:cover; }
+.gold { color:var(--gold); }
+
+/* ANNOUNCEMENT */
+.announcement {
+  background:var(--gold);
+  color:#100e09;
+  text-align:center;
+  padding:9px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2px;
+}
+
+/* HEADER */
+header {
+  height:83px;
+  padding:0 4.5%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:rgba(8,8,7,.96);
+  border-bottom:1px solid rgba(255,255,255,.07);
+  position:sticky;
+  top:0;
+  z-index:50;
+}
+.logo {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.logo-symbol {
+  font-family:var(--serif);
+  font-size:57px;
+  line-height:1;
+  color:var(--gold);
+}
+.logo-name {
+  font-family:var(--serif);
+  font-size:29px;
+  font-weight:700;
+}
+.logo-tag {
+  font-size:8px;
+  letter-spacing:3px;
+  color:#c5bca9;
+  margin-top:3px;
+}
+nav {
+  display:flex;
+  align-items:center;
+  gap:35px;
+}
+nav a {
+  font-size:13px;
+  transition:.3s;
+}
+nav a:hover { color:var(--gold); }
+.header-actions {
+  display:flex;
+  gap:22px;
+  align-items:center;
+}
+.icon-btn {
+  background:none;
+  border:0;
+  color:white;
+  font-size:23px;
+  position:relative;
+}
+.cart-count {
+  position:absolute;
+  top:-9px;
+  right:-10px;
+  background:var(--gold);
+  color:#111;
+  border-radius:50%;
+  width:18px;
+  height:18px;
+  font-size:10px;
+  display:grid;
+  place-items:center;
+  font-weight:bold;
+}
+.menu-btn { display:none; }
+
+/* HERO */
+.hero {
+  min-height:490px;
+  display:flex;
+  align-items:center;
+  padding:55px 4.5%;
+  position:relative;
+  overflow:hidden;
+  background:
+  linear-gradient(90deg,rgba(0,0,0,.96) 0%,rgba(0,0,0,.8) 38%,rgba(0,0,0,.08) 100%),
+  url('https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=1800&q=90') center 48%/cover;
+}
+.hero-content {
+  max-width:560px;
+  position:relative;
+  z-index:2;
+}
+.eyebrow {
+  color:var(--gold);
+  font-size:13px;
+  letter-spacing:3px;
+  font-weight:600;
+  margin-bottom:16px;
+}
+.hero h1 {
+  font-family:var(--serif);
+  font-size:clamp(55px,7vw,90px);
+  font-weight:500;
+  line-height:.9;
+  letter-spacing:-2px;
+}
+.hero h1 span { color:var(--gold); }
+.hero p {
+  color:#e4e0d8;
+  font-size:16px;
+  line-height:1.8;
+  margin:22px 0;
+  max-width:390px;
+}
+.gold-btn {
+  border:0;
+  background:linear-gradient(110deg,#d5a53c,#f5d47d);
+  color:#100e09;
+  padding:15px 30px;
+  border-radius:40px;
+  font-weight:700;
+  font-size:13px;
+  transition:.3s;
+}
+.gold-btn:hover {
+  transform:translateY(-3px);
+  box-shadow:0 8px 25px rgba(220,174,69,.25);
+}
+.gold-btn span { margin-left:10px; }
+
+/* TRUST BAR */
+.trust-bar {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  padding:24px 4%;
+  background:#11110f;
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+.trust-item {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:15px;
+  padding:5px 15px;
+  border-right:1px solid rgba(255,255,255,.2);
+}
+.trust-item:last-child { border:0; }
+.trust-icon { font-size:30px; color:var(--gold); }
+.trust-item p { font-size:12px; line-height:1.6; }
+
+/* GENERAL SECTIONS */
+.section { padding:65px 4.5%; }
+.section-heading {
+  text-align:center;
+  margin-bottom:32px;
+}
+.section-heading h2 {
+  font-family:var(--serif);
+  font-size:43px;
+  font-weight:600;
+}
+.section-heading p {
+  color:var(--muted);
+  font-size:12px;
+  margin-top:8px;
+}
+.heading-line {
+  width:95px;
+  height:1px;
+  background:var(--gold);
+  display:inline-block;
+  vertical-align:middle;
+  margin:0 17px 12px;
+}
+
+/* CATEGORIES */
+.categories {
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:15px;
+}
+.category {
+  position:relative;
+  height:175px;
+  overflow:hidden;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,.16);
+  cursor:pointer;
+}
+.category img {
+  height:100%;
+  transition:.5s;
+}
+.category:hover img { transform:scale(1.1); }
+.category:after {
+  content:"";
+  position:absolute;
+  inset:40% 0 0;
+  background:linear-gradient(transparent,rgba(0,0,0,.95));
+}
+.category h3 {
+  position:absolute;
+  bottom:16px;
+  left:5px;
+  right:5px;
+  z-index:2;
+  text-align:center;
+  font-size:12px;
+}
+
+/* PRODUCTS */
+.product-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+.product-card {
+  background:#10100e;
+  border:1px solid rgba(255,255,255,.17);
+  border-radius:12px;
+  overflow:hidden;
+  transition:.3s;
+}
+.product-card:hover {
+  border-color:var(--gold);
+  transform:translateY(-5px);
+}
+.product-image {
+  height:220px;
+  position:relative;
+  background:#181715;
+  overflow:hidden;
+}
+.product-image img {
+  height:100%;
+  transition:.5s;
+}
+.product-card:hover .product-image img {
+  transform:scale(1.06);
+}
+.product-label {
+  position:absolute;
+  top:12px;
+  right:12px;
+  background:var(--gold);
+  color:#111;
+  padding:7px 13px;
+  border-radius:20px;
+  font-size:10px;
+  font-weight:700;
+}
+.product-info { padding:14px; }
+.product-info h3 {
+  font-size:14px;
+  font-weight:600;
+  margin-bottom:7px;
+}
+.rating {
+  color:var(--gold);
+  font-size:13px;
+  margin-bottom:13px;
+}
+.rating span {
+  color:#aaa;
+  font-size:11px;
+  margin-left:5px;
+}
+.product-bottom {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+}
+.price {
+  font-size:16px;
+  font-weight:700;
+}
+.add-btn {
+  background:var(--gold);
+  color:#111;
+  border:0;
+  padding:10px 14px;
+  border-radius:7px;
+  font-size:11px;
+  font-weight:700;
+}
+.add-btn:hover { background:var(--gold-light); }
+
+/* PROMO BANNER */
+.promo {
+  min-height:280px;
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  padding:45px 7%;
+  background:
+  linear-gradient(90deg,transparent 0%,rgba(0,0,0,.85) 49%,#000 100%),
+  url('https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=1600&q=85') center/cover;
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+.promo-content { max-width:480px; }
+.promo h2 {
+  font-family:var(--serif);
+  font-size:49px;
+  line-height:1.05;
+  margin-bottom:20px;
+}
+.promo h2 span { color:var(--gold); }
+
+/* ABOUT */
+.about {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+.about img {
+  height:400px;
+  border-radius:12px;
+}
+.about h2 {
+  font-family:var(--serif);
+  font-size:48px;
+  line-height:1;
+  margin:14px 0 20px;
+}
+.about p {
+  color:var(--muted);
+  line-height:1.9;
+  font-size:14px;
+  margin-bottom:24px;
+}
+
+/* REVIEWS */
+.reviews {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.review {
+  background:var(--surface);
+  padding:27px;
+  border:1px solid var(--border);
+  border-radius:10px;
+}
+.review .stars { color:var(--gold); margin-bottom:14px; }
+.review p {
+  color:#c4c0b8;
+  font-size:13px;
+  line-height:1.8;
+  margin-bottom:18px;
+}
+.review h4 { font-size:13px; }
+.review small { color:var(--muted); }
+
+/* NEWSLETTER */
+.newsletter {
+  background:#14120e;
+  padding:65px 20px;
+  text-align:center;
+  border-top:1px solid var(--border);
+}
+.newsletter h2 {
+  font-family:var(--serif);
+  font-size:42px;
+}
+.newsletter p {
+  color:var(--muted);
+  margin:10px 0 24px;
+  font-size:13px;
+}
+.newsletter-form {
+  display:flex;
+  max-width:450px;
+  margin:auto;
+}
+.newsletter-form input {
+  flex:1;
+  min-width:0;
+  background:#090908;
+  border:1px solid #49402d;
+  color:white;
+  padding:14px;
+  outline:none;
+}
+.newsletter-form button {
+  border-radius:0;
+}
+
+/* FOOTER */
+footer {
+  background:#050504;
+  padding:55px 4.5% 20px;
+  border-top:1px solid var(--border);
+}
+.footer-grid {
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr 1.3fr;
+  gap:35px;
+  margin-bottom:40px;
+}
+.footer-brand p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.8;
+  margin-top:15px;
+  max-width:280px;
+}
+.footer-col h4 {
+  color:var(--gold);
+  font-size:13px;
+  margin-bottom:18px;
+}
+.footer-col a {
+  display:block;
+  color:#aaa;
+  font-size:12px;
+  margin-bottom:13px;
+}
+.footer-col a:hover { color:var(--gold); }
+.footer-bottom {
+  border-top:1px solid #29251d;
+  padding-top:20px;
+  text-align:center;
+  color:#888;
+  font-size:11px;
+}
+
+/* CART DRAWER */
+.overlay {
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.72);
+  z-index:90;
+  display:none;
+}
+.overlay.show { display:block; }
+.cart-drawer {
+  position:fixed;
+  top:0;
+  right:-450px;
+  width:min(420px,100%);
+  height:100%;
+  background:#11110f;
+  z-index:100;
+  padding:25px;
+  transition:.35s;
+  display:flex;
+  flex-direction:column;
+}
+.cart-drawer.open { right:0; }
+.cart-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding-bottom:20px;
+  border-bottom:1px solid var(--border);
+}
+.cart-header h2 {
+  font-family:var(--serif);
+  font-size:30px;
+}
+.close-btn {
+  background:none;
+  color:white;
+  border:0;
+  font-size:25px;
+}
+.cart-items {
+  flex:1;
+  overflow:auto;
+  padding:15px 0;
+}
+.cart-item {
+  display:grid;
+  grid-template-columns:75px 1fr;
+  gap:15px;
+  padding:13px 0;
+  border-bottom:1px solid #29251d;
+}
+.cart-item img {
+  height:80px;
+  border-radius:7px;
+}
+.cart-item h4 { font-size:13px; margin-bottom:7px; }
+.cart-item p { color:var(--gold); font-size:13px; }
+.cart-controls {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  margin-top:10px;
+}
+.cart-controls button {
+  background:#29251d;
+  color:white;
+  border:0;
+  padding:4px 10px;
+}
+.remove-btn {
+  color:#d98b7c!important;
+  background:none!important;
+  padding:0!important;
+  font-size:11px;
+}
+.cart-footer {
+  border-top:1px solid var(--border);
+  padding-top:20px;
+}
+.cart-total {
+  display:flex;
+  justify-content:space-between;
+  font-size:17px;
+  font-weight:700;
+  margin-bottom:18px;
+}
+.checkout-btn { width:100%; }
+.empty-cart {
+  text-align:center;
+  color:var(--muted);
+  padding:55px 10px;
+}
+
+/* MOBILE */
+@media(max-width:1000px) {
+  .categories { grid-template-columns:repeat(3,1fr); }
+  .product-grid { grid-template-columns:repeat(2,1fr); }
+  nav { gap:18px; }
+}
+@media(max-width:700px) {
+  header { height:72px; padding:0 5%; }
+  .logo-symbol { font-size:45px; }
+  .logo-name { font-size:23px; }
+  .logo-tag { font-size:7px; }
+  nav {
+    display:none;
+    position:absolute;
+    top:72px;
+    left:0;
+    right:0;
+    padding:25px;
+    background:#0d0d0b;
+    flex-direction:column;
+    align-items:flex-start;
+    border-bottom:1px solid var(--border);
+  }
+  nav.show { display:flex; }
+  .menu-btn { display:block; }
+  .header-actions { gap:14px; }
+  .hero { min-height:510px; background-position:62% center; }
+  .hero h1 { font-size:61px; }
+  .hero p { font-size:14px; }
+  .trust-bar { grid-template-columns:repeat(2,1fr); gap:18px 0; }
+  .trust-item:nth-child(2) { border-right:0; }
+  .trust-item { justify-content:flex-start; padding:5px; }
+  .trust-icon { font-size:25px; }
+  .trust-item p { font-size:10px; }
+  .section { padding:48px 5%; }
+  .section-heading h2 { font-size:35px; }
+  .heading-line { width:30px; margin:0 8px 10px; }
+  .categories { grid-template-columns:repeat(2,1fr); gap:10px; }
+  .category { height:155px; }
+  .product-grid { gap:10px; }
+  .product-image { height:175px; }
+  .product-info { padding:10px; }
+  .product-info h3 { font-size:12px; }
+  .product-bottom { flex-wrap:wrap; }
+  .price { font-size:14px; }
+  .add-btn { padding:9px 10px; font-size:10px; }
+  .promo {
+    min-height:300px;
+    justify-content:center;
+    text-align:center;
+    background-position:35% center;
+  }
+  .promo h2 { font-size:40px; }
+  .about { grid-template-columns:1fr; gap:25px; }
+  .about img { height:280px; }
+  .about h2 { font-size:40px; }
+  .reviews { grid-template-columns:1fr; }
+  .footer-grid { grid-template-columns:1fr 1fr; gap:30px 15px; }
+  .newsletter h2 { font-size:34px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+  LUXURY IN EVERY SPRAY &nbsp; | &nbsp; DISCOVER YOUR SIGNATURE SCENT
+</div>
+
+<header>
+  <a href="#" class="logo">
+    <div class="logo-symbol">M</div>
+    <div>
+      <div class="logo-name">Maura Scent</div>
+      <div class="logo-tag">LUXURY IN EVERY SPRAY</div>
+    </div>
+  </a>
+
+  <nav id="navigation">
+    <a href="#">Home</a>
+    <a href="#categories">Shop</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#newsletter">Offers</a>
+    <a href="#footer">Contact</a>
+  </nav>
+
+  <div class="header-actions">
+    <button class="icon-btn" aria-label="Search" onclick="document.getElementById('products').scrollIntoView()">⌕</button>
+    <button class="icon-btn" aria-label="Account" onclick="alert('Customer account registration will be connected here.')">♙</button>
+    <button class="icon-btn" aria-label="Shopping cart" onclick="openCart()">
+      🛒 <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="icon-btn menu-btn" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">WELCOME TO MAURA SCENT</div>
+    <h1>Discover Your <span>Signature</span> Scent</h1>
+    <p>Premium fragrances. Timeless elegance. Unforgettable presence.</p>
+    <a href="#products" class="gold-btn">Shop Now <span>→</span></a>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust-bar">
+  <div class="trust-item">
+    <div class="trust-icon">◇</div>
+    <p>100% Authentic<br>Products</p>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">♧</div>
+    <p>Fast & Reliable<br>Delivery</p>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">♢</div>
+    <p>Secure Payments<br>(Paystack)</p>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">♧</div>
+    <p>Customer<br>Support</p>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+  <div class="section-heading">
+    <h2><span class="heading-line"></span>Shop by Category<span class="heading-line"></span></h2>
+    <p>Explore fragrances that define your personality.</p>
+  </div>
+
+  <div class="categories">
+    <a class="category" href="#products" onclick="filterProducts('men')">
+      <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=500&q=80" alt="Men's fragrances">
+      <h3>Men's Fragrances</h3>
+    </a>
+    <a class="category" href="#products" onclick="filterProducts('women')">
+      <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=500&q=80" alt="Women's fragrances">
+      <h3>Women's Fragrances</h3>
+    </a>
+    <a class="category" href="#products" onclick="filterProducts('unisex')">
+      <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=500&q=80" alt="Unisex perfumes">
+      <h3>Unisex Perfumes</h3>
+    </a>
+    <a class="category" href="#products" onclick="filterProducts('gift')">
+      <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=500&q=80" alt="Gift sets">
+      <h3>Gift Sets</h3>
+    </a>
+    <a class="category" href="#products" onclick="filterProducts('body')">
+      <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500&q=80" alt="Body sprays">
+      <h3>Body Sprays</h3>
+    </a>
+    <a class="category" href="#products" onclick="filterProducts('accessories')">
+      <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=500&q=80" alt="Fragrance accessories">
+      <h3>Accessories</h3>
+    </a>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+  <div class="section-heading">
+    <h2><span class="heading-line"></span>Featured Products<span class="heading-line"></span></h2>
+    <p>Carefully selected fragrances for every occasion.</p>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+  <div style="text-align:center;margin-top:35px">
+    <button class="gold-btn" onclick="filterProducts('all')">View All Products →</button>
+  </div>
+</section>
+
+<!-- PROMOTION -->
+<section class="promo">
+  <div class="promo-content">
+    <div class="eyebrow">THE ART OF FRAGRANCE</div>
+    <h2>Experience Luxury with <span>Maura Scent</span></h2>
+    <a href="#products" class="gold-btn">Shop The Collection →</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="about">
+    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1000&q=85" alt="Luxury beauty collection">
+    <div>
+      <div class="eyebrow">OUR STORY</div>
+      <h2>Beauty is in the <span class="gold">Details.</span></h2>
+      <p>At Maura Scent, we believe that fragrance is more than just a scent. It is an expression of personality, confidence and individuality.</p>
+      <p>Discover a carefully curated collection of fragrances and beauty essentials designed to make every moment unforgettable.</p>
+      <a href="#products" class="gold-btn">Explore Our Collection →</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="section-heading">
+    <h2><span class="heading-line"></span>Customer Experiences<span class="heading-line"></span></h2>
+    <p>Discover what our customers say.</p>
+  </div>
+
+  <div class="reviews">
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>"Absolutely love my fragrance. The packaging was beautiful and the scent is amazing."</p>
+      <h4>Happy Customer</h4>
+      <small>Verified purchase</small>
+    </div>
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>"A beautiful shopping experience. Great presentation and excellent customer service."</p>
+      <h4>Happy Customer</h4>
+      <small>Verified purchase</small>
+    </div>
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>"My new favourite fragrance store. I will definitely be ordering again."</p>
+      <h4>Happy Customer</h4>
+      <small>Verified purchase</small>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter" id="newsletter">
+  <div class="eyebrow">THE MAURA EXPERIENCE</div>
+  <h2>Stay in the World of Luxury</h2>
+  <p>Subscribe for new arrivals, exclusive offers and fragrance inspiration.</p>
+  <form class="newsletter-form" onsubmit="subscribe(event)">
+    <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+    <button class="gold-btn" type="submit">Subscribe</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="logo">
+        <div class="logo-symbol">M</div>
+        <div>
+          <div class="logo-name">Maura Scent</div>
+          <div class="logo-tag">LUXURY IN EVERY SPRAY</div>
+        </div>
+      </a>
+      <p>Discover your signature scent. Premium fragrances and beauty essentials for unforgettable moments.</p>
+    </div>
+    <div class="footer-col">
+      <h4>SHOP</h4>
+      <a href="#products">All Products</a>
+      <a href="#categories">Men's Fragrances</a>
+      <a href="#categories">Women's Fragrances</a>
+      <a href="#categories">Gift Sets</a>
+    </div>
+    <div class="footer-col">
+      <h4>INFORMATION</h4>
+      <a href="#about">Our Story</a>
+      <a href="#reviews">Customer Reviews</a>
+      <a href="#">Shipping Policy</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+    <div class="footer-col">
+      <h4>CONTACT</h4>
+      <a href="mailto:hello@maurascent.com">Email Us</a>
+      <a href="#footer">Customer Support</a>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © <span id="year"></span> Maura Scent. All rights reserved. Luxury in Every Spray.
+  </div>
+</footer>
+
+<!-- CART -->
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h2>Your Shopping Bag</h2>
+    <button class="close-btn" onclick="closeCart()">×</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <span id="cartTotal">$0.00</span>
+    </div>
+    <button class="gold-btn checkout-btn" onclick="checkout()">Proceed to Checkout →</button>
+    <p style="color:#888;font-size:10px;text-align:center;margin-top:12px">Secure checkout powered by Paystack</p>
+  </div>
+</aside>
+
+<script>
+const products = [
+  {
+    id:1,
+    name:"Bleu de Chanel Perfume",
+    price:89.99,
+    category:"men",
+    label:"Best Seller",
+    image:"https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85"
+  },
+  {
+    id:2,
+    name:"Miss Dior Perfume",
+    price:79.99,
+    category:"women",
+    label:"New",
+    image:"https://images.unsplash.com/photo-1541643600914-78b084683601?w=700&q=85"
+  },
+  {
+    id:3,
+    name:"YSL Libre Perfume",
+    price:94.99,
+    category:"women",
+    label:"Hot Deal",
+    image:"https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=700&q=85"
+  },
+  {
+    id:4,
+    name:"Sauvage Dior Perfume",
+    price:84.99,
+    category:"men",
+    label:"",
+    image:"https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=700&q=85"
+  },
+  {
+    id:5,
+    name:"Luxury Oud Collection",
+    price:109.99,
+    category:"unisex",
+    label:"Premium",
+    image:"https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=700&q=85"
+  },
+  {
+    id:6,
+    name:"Signature Gift Set",
+    price:69.99,
+    category:"gift",
+    label:"Gift Idea",
+    image:"https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=700&q=85"
+  },
+  {
+    id:7,
+    name:"Luxury Body Mist",
+    price:29.99,
+    category:"body",
+    label:"",
+    image:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=700&q=85"
+  },
+  {
+    id:8,
+    name:"Fragrance Collection",
+    price:59.99,
+    category:"accessories",
+    label:"Exclusive",
+    image:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=700&q=85"
+  }
+];
+
+let cart = [];
+
+function renderProducts(list=products) {
+  const grid = document.getElementById("productGrid");
+  grid.innerHTML = list.map(p => `
+    <article class="product-card">
+      <div class="product-image">
+        <img src="${p.image}" alt="${p.name}" loading="lazy">
+        ${p.label ? `<span class="product-label">${p.label}</span>` : ""}
+      </div>
+      <div class="product-info">
+        <h3>${p.name}</h3>
+        <div class="rating">★★★★★ <span>(4.8)</span></div>
+        <div class="product-bottom">
+          <span class="price">$${p.price.toFixed(2)}</span>
+          <button class="add-btn" onclick="addToCart(${p.id})">Add to Cart</button>
+        </div>
+      </div>
+    </article>
+  `).join("");
+}
+
+function filterProducts(category) {
+  const list = category === "all"
+    ? products
+    : products.filter(p => p.category === category);
+  renderProducts(list);
+}
+
+function addToCart(id) {
+  const product = products.find(p => p.id === id);
+  const existing = cart.find(p => p.id === id);
+  if(existing) existing.quantity++;
+  else cart.push({...product, quantity:1});
+  updateCart();
+  openCart();
+}
+
+function updateCart() {
+  const count = cart.reduce((sum,p) => sum+p.quantity,0);
+  const total = cart.reduce((sum,p) => sum+p.price*p.quantity,0);
+
+  document.getElementById("cartCount").textContent = count;
+  document.getElementById("cartTotal").textContent = "$"+total.toFixed(2);
+
+  const container = document.getElementById("cartItems");
+
+  if(!cart.length) {
+    container.innerHTML = '<div class="empty-cart">Your shopping bag is empty.<br><br>Discover your signature scent.</div>';
+    return;
+  }
+
+  container.innerHTML = cart.map(p => `
+    <div class="cart-item">
+      <img src="${p.image}" alt="${p.name}">
+      <div>
+        <h4>${p.name}</h4>
+        <p>$${(p.price*p.quantity).toFixed(2)}</p>
+        <div class="cart-controls">
+          <button onclick="changeQuantity(${p.id},-1)">−</button>
+          <span>${p.quantity}</span>
+          <button onclick="changeQuantity(${p.id},1)">+</button>
+          <button class="remove-btn" onclick="removeItem(${p.id})">Remove</button>
+        </div>
+      </div>
+    </div>
+  `).join("");
+}
+
+function changeQuantity(id,change) {
+  const item = cart.find(p=>p.id===id);
+  if(!item) return;
+  item.quantity += change;
+  if(item.quantity <= 0) removeItem(id);
+  else updateCart();
+}
+
+function removeItem(id) {
+  cart = cart.filter(p=>p.id!==id);
+  updateCart();
+}
+
+function openCart() {
+  document.getElementById("cartDrawer").classList.add("open");
+  document.getElementById("overlay").classList.add("show");
+}
+
+function closeCart() {
+  document.getElementById("cartDrawer").classList.remove("open");
+  document.getElementById("overlay").classList.remove("show");
+}
+
+function toggleMenu() {
+  document.getElementById("navigation").classList.toggle("show");
+}
+
+function subscribe(event) {
+  event.preventDefault();
+  alert("Thank you for your interest in Maura Scent!");
+  document.getElementById("newsletterEmail").value="";
+}
+
+/*
+  PAYSTACK CONFIGURATION
+
+  Replace the public key below with your actual Paystack
+  TEST or LIVE public key.
+
+  The example prices are USD. Confirm that USD is enabled
+  for your Paystack account before using this configuration.
+
+  IMPORTANT:
+  A production backend must create the transaction and verify
+  the payment reference with Paystack before fulfilling orders.
+*/
+
+const PAYSTACK_PUBLIC_KEY = "pk_test_REPLACE_WITH_YOUR_PUBLIC_KEY";
+
+async function checkout() {
+  if(!cart.length) {
+    alert("Your shopping bag is empty.");
+    return;
+  }
+
+  const email = prompt("Enter your email address for checkout:");
+  if(!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    alert("Please enter a valid email address.");
+    return;
+  }
+
+  if(PAYSTACK_PUBLIC_KEY.includes("REPLACE")) {
+    alert("Paystack is not configured yet. Add your public key and connect the secure backend checkout before accepting payments.");
+    return;
+  }
+
+  const amount = cart.reduce((sum,p)=>sum+p.price*p.quantity,0);
+
+  const handler = PaystackPop.setup({
+    key:PAYSTACK_PUBLIC_KEY,
+    email:email,
+    amount:Math.round(amount*100),
+    currency:"USD",
+    ref:"MAURA_"+Date.now(),
+    callback:function(response) {
+      alert("Payment submitted. Reference: "+response.reference+". Your order must be verified by the Maura Scent server before fulfillment.");
+    },
+    onClose:function() {
+      console.log("Payment window closed.");
+    }
+  });
+
+  handler.openIframe();
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+renderProducts();
+updateCart();
+</script>
+
+</body>
+</html>
